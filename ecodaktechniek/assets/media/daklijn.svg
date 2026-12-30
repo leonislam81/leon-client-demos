@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" fill="none" stroke="#9ACD32" stroke-width="1.1">
+<defs><path id="leaf" d="M42 311Q-6 114 208 77Q408 47 481 10Q457 305 235 299L42 311Z"/></defs>
+<g opacity=".6">
+<use href="#leaf"/><use href="#leaf" x="16" y="11"/><use href="#leaf" x="32" y="22"/><use href="#leaf" x="48" y="33"/><use href="#leaf" x="64" y="44"/><use href="#leaf" x="80" y="55"/>
+<path d="M-20 340Q149 180 335 113T481 10M154 210L148 93M221 173L222 76M293 133L293 61M367 102V45M154 210L329 281M221 173L389 242M293 133L428 192M367 102L457 134"/>
+</g></svg>
