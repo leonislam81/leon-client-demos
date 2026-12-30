@@ -198,3 +198,4 @@ main section:not(.hero):not(.dark) [role="status"]{
 @media(max-width:1100px){
   .pipes:after{background:linear-gradient(95deg,#02172cf5,#03182dc4)}
 }
+section:not(.dark) small{color:#b3541e}
