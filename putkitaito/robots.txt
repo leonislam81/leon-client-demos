@@ -1,0 +1,6 @@
+# Demo site — disallow indexing while concept is under review
+User-agent: *
+Disallow: /
+
+# Production sitemap location (enable when live):
+# Sitemap: https://demo.leonislam.com/putkitaito/sitemap.xml
